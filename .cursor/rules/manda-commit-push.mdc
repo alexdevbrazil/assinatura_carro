@@ -1,0 +1,14 @@
+---
+description: Quando o usuário escrever "manda", executar git commit e push
+alwaysApply: true
+---
+
+# Comando "manda" — Commit e Push
+
+Quando o usuário escrever **"manda"** (ou pedir para "mandar"), interprete como solicitação para:
+
+1. **Adicionar** todas as alterações: `git add .`
+2. **Commitar** com uma mensagem adequada (ex.: "atualizações" ou descreva brevemente as mudanças): `git commit -m "..."`
+3. **Enviar** para o remoto: `git push origin main`
+
+Execute os comandos no diretório do projeto (raiz do workspace). Se não houver alterações para commit, informe o usuário. Se o usuário quiser uma mensagem de commit específica, use-a; caso contrário, use uma mensagem genérica como "atualizações" ou baseada nos arquivos alterados.
