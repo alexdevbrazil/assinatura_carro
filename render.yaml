@@ -1,0 +1,8 @@
+# Render.com - Static Site (Calculadora Compra vs Assinatura)
+# https://docs.render.com/blueprint-spec
+services:
+  - type: web
+    name: assinatura-carro
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: .
